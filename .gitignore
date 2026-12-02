@@ -15,6 +15,15 @@
 /[Uu]ser[Ss]ettings/
 *.log
 
+# Unity generated folders
+/A3-Simcade/[Ll]ibrary/
+/A3-Simcade/[Tt]emp/
+/A3-Simcade/[Oo]bj/
+/A3-Simcade/[Ll]ogs/
+/A3-Simcade/[Uu]ser[Ss]ettings/
+/A3-Simcade/[Bb]uild/
+/A3-Simcade/[Bb]uilds/
+/A3-Simcade/.vs/
 # Memory Profiler generated files
 # MemoryCaptures can get excessive in size
 # They also could contain extremely sensitive data
