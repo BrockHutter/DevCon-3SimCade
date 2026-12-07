@@ -4,5 +4,11 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/ShoppingScene.unity
+    guid: 508603d336601864c8a191f83bd0be6c
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 590e1e4a2a3c3364ab73e80dd7cce68c
   m_configObjects: {}
