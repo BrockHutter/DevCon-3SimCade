@@ -31,7 +31,10 @@ public class ObjectPickup : MonoBehaviour
 
         if (Physics.Raycast(transform.position, transform.forward, out hit, pickupRange))
         {
-            if (hit.collider.CompareTag("Pickup"))
+            if (hit.collider.CompareTag("Cube") ||
+                hit.collider.CompareTag("Pyramid") ||
+                hit.collider.CompareTag("Sphere") ||
+                hit.collider.CompareTag("Cylinder"))
             {
                 heldObject = hit.collider.gameObject;
 
@@ -44,6 +47,7 @@ public class ObjectPickup : MonoBehaviour
                     rb.isKinematic = true;
                 }
 
+                //Attach object to hold position
                 heldObject.transform.SetParent(holdPosition);
 
                 //Preserve object scale
