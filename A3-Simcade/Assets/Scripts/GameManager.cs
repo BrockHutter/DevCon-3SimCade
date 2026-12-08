@@ -6,27 +6,24 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    private float privateTimer = 0;
+    private float privateTimer = 60;
     public TMP_Text timerText;
 
     // Update is called once per frame
     void Update()
     {
-        privateTimer += Time.deltaTime;
+        privateTimer -= Time.deltaTime;
         UpdateTimer();
         GameOver();
     }
 
     private void UpdateTimer()
     {
-        int min = Mathf.FloorToInt(privateTimer / 60);
-        int sec = Mathf.FloorToInt(privateTimer % 60);
-        int mil = Mathf.FloorToInt(privateTimer * 100) % 100;
-        timerText.text = "Time: " + min + ":" + sec + "." + mil;
+        timerText.text = $"Time: {privateTimer}";
     }
     private void GameOver()
     {
-        if (privateTimer == 60) 
+        if (privateTimer == 0) 
         {
             SceneManager.LoadScene("GameOver");
         }
