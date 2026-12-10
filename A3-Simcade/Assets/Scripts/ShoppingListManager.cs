@@ -43,7 +43,7 @@ public class ShoppingListManager : MonoBehaviour
         bool cylindersDone = gameManager.ChocolateCount >= requiredCylinders;
 
         shoppingListText.text =
-            "SHOPPING LIST\n\n" +
+            "SHOPPING LIST:\n\n" +
 
             "Cereal boxes: " + gameManager.CerealCount + "/" + requiredCereal +
             (cubesDone ? " [X]" : " [ ]") + "\n\n" +

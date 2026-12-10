@@ -5,6 +5,6 @@ public class RestartButton : MonoBehaviour
 {
     public void RestartGame()
     {
-        SceneManager.LoadScene("ShoppingScene");
+        SceneManager.LoadScene("Main_Game");
     }
 }

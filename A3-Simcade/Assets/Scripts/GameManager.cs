@@ -37,13 +37,15 @@ public class GameManager : MonoBehaviour
 
     private void UpdateTimer()
     {
-        timerText.text = $"Time: {Mathf.Max(0, privateTimer):F0}";
+        timerText.text = $"Time till store closes: {Mathf.Max(0, privateTimer):F0}";
     }
 
     private void GameOver()
     {
         if (privateTimer <= 0)
         {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
             SceneManager.LoadScene("GameOver");
         }
     }
@@ -72,8 +74,6 @@ public class GameManager : MonoBehaviour
                     rb.angularVelocity = Vector3.zero;
                 }
 
-                Debug.Log(item.tag + " added to cart!");
-
                 UpdateShoppingCart();
             }
         }
@@ -89,8 +89,6 @@ public class GameManager : MonoBehaviour
         {
             //Detach item from shopping cart
             item.transform.SetParent(null);
-
-            Debug.Log(item.tag + " removed from cart!");
 
             UpdateShoppingCart();
         }
