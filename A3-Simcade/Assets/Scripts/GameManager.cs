@@ -11,13 +11,19 @@ public class GameManager : MonoBehaviour
 
     public TMP_Text timerText;
 
-    // Shopping cart UI text
-    public TMP_Text cubeText;
-    public TMP_Text pyramidText;
-    public TMP_Text sphereText;
-    public TMP_Text cylinderText;
+    //Shopping cart UI text
+    public TMP_Text cerealText;
+    public TMP_Text milkText;
+    public TMP_Text appleText;
+    public TMP_Text chocolateText;
 
-    // Shopping cart contents
+    //Defining counters
+    public int CerealCount { get; private set; }
+    public int MilkCount { get; private set; }
+    public int AppleCount { get; private set; }
+    public int ChocolateCount { get; private set; }
+
+    //Shopping cart contents
     private HashSet<GameObject> itemsInCart = new HashSet<GameObject>();
 
     void Update()
@@ -42,7 +48,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // Detect objects entering the cart
+    //Detect objects entering the cart
     private void OnTriggerEnter(Collider other)
     {
         GameObject item = other.attachedRigidbody != null
@@ -56,10 +62,8 @@ public class GameManager : MonoBehaviour
         {
             if (itemsInCart.Add(item))
             {
-                // Attach item to shopping cart
+                //Attach item to shopping cart
                 item.transform.SetParent(transform);
-
-                // Disable physics while inside cart
                 Rigidbody rb = item.GetComponent<Rigidbody>();
 
                 if (rb != null)
@@ -75,7 +79,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // Detect objects leaving the cart
     private void OnTriggerExit(Collider other)
     {
         GameObject item = other.attachedRigidbody != null
@@ -84,7 +87,7 @@ public class GameManager : MonoBehaviour
 
         if (itemsInCart.Remove(item))
         {
-            // Detach item from shopping cart
+            //Detach item from shopping cart
             item.transform.SetParent(null);
 
             Debug.Log(item.tag + " removed from cart!");
@@ -93,7 +96,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // Update shopping cart UI
+    //Update shopping cart UI
     private void UpdateShoppingCart()
     {
         int cubes = 0;
@@ -119,9 +122,14 @@ public class GameManager : MonoBehaviour
                 cylinders++;
         }
 
-        cubeText.text = "Cereal: " + cubes;
-        pyramidText.text = "Milk: " + pyramids;
-        sphereText.text = "Apples: " + spheres;
-        cylinderText.text = "Chocolate Bars: " + cylinders;
+        CerealCount = cubes;
+        MilkCount = pyramids;
+        AppleCount = spheres;
+        ChocolateCount = cylinders;
+
+        cerealText.text = "Cereal: " + cubes;
+        milkText.text = "Milk: " + pyramids;
+        appleText.text = "Apples: " + spheres;
+        chocolateText.text = "Chocolate Bars: " + cylinders;
     }
 }
