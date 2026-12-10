@@ -23487,6 +23487,81 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1737779834278554726, guid: d42bd3f364e61ea4db2ea68df4aa69bb, type: 3}
   m_PrefabInstance: {fileID: 260137392}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &260190824
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 260190825}
+  - component: {fileID: 260190827}
+  - component: {fileID: 260190826}
+  m_Layer: 5
+  m_Name: Crosshair
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &260190825
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260190824}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.27, y: 0.27, z: 0.27}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 305705096}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 90, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &260190826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260190824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.7754717, g: 1, b: 0.8009065, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &260190827
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260190824}
+  m_CullTransparentMesh: 1
 --- !u!1 &261721818
 GameObject:
   m_ObjectHideFlags: 0
@@ -145269,6 +145344,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PressE
       objectReference: {fileID: 0}
+    - target: {fileID: 4251578782133200424, guid: f60e004c53db15442932e67eae578c7b, type: 3}
+      propertyPath: m_text
+      value: 'Time: 2:00.00'
+      objectReference: {fileID: 0}
     - target: {fileID: 4751380532948412187, guid: f60e004c53db15442932e67eae578c7b, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 594.8
@@ -145279,7 +145358,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4923271068351512349, guid: f60e004c53db15442932e67eae578c7b, type: 3}
       propertyPath: m_text
-      value: Press E to pickup objects or push cart!
+      value: Press E to pickup objects!
       objectReference: {fileID: 0}
     - target: {fileID: 8216945309585731590, guid: f60e004c53db15442932e67eae578c7b, type: 3}
       propertyPath: m_Pivot.x
@@ -145374,6 +145453,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8216945309585731590, guid: f60e004c53db15442932e67eae578c7b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 237507998}
+    - targetCorrespondingSourceObject: {fileID: 8216945309585731590, guid: f60e004c53db15442932e67eae578c7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 260190825}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f60e004c53db15442932e67eae578c7b, type: 3}
 --- !u!114 &1684203148 stripped
