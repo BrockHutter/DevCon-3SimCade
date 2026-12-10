@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    private float privateTimer = 60;
+    private float privateTimer = 120;
 
     public TMP_Text timerText;
 
@@ -119,9 +119,9 @@ public class GameManager : MonoBehaviour
                 cylinders++;
         }
 
-        cubeText.text = "Cubes: " + cubes;
-        pyramidText.text = "Pyramids: " + pyramids;
-        sphereText.text = "Spheres: " + spheres;
-        cylinderText.text = "Cylinders: " + cylinders;
+        cubeText.text = "Cereal: " + cubes;
+        pyramidText.text = "Milk: " + pyramids;
+        sphereText.text = "Apples: " + spheres;
+        cylinderText.text = "Chocolate Bars: " + cylinders;
     }
 }
