@@ -12,7 +12,7 @@ public class ShoppingListManager : MonoBehaviour
     private int requiredCereal;
     private int requiredMilk;
     private int requiredApples;
-    private int requiredCylinders;
+    private int requiredChocolate;
 
     void Start()
     {
@@ -25,22 +25,22 @@ public class ShoppingListManager : MonoBehaviour
         UpdateShoppingList();
     }
 
-    // Generate randomized shopping requirements
+    //Generate randomized shopping requirements
     void GenerateShoppingList()
     {
         requiredCereal = Random.Range(1, 3);
         requiredMilk = Random.Range(1, 3);
         requiredApples = Random.Range(1, 3);
-        requiredCylinders = Random.Range(1, 3);
+        requiredChocolate = Random.Range(1, 3);
     }
 
-    // Update the shopping list UI
+    //Update the shopping list UI
     void UpdateShoppingList()
     {
         bool cubesDone = gameManager.CerealCount >= requiredCereal;
         bool pyramidsDone = gameManager.MilkCount >= requiredMilk;
         bool spheresDone = gameManager.AppleCount >= requiredApples;
-        bool cylindersDone = gameManager.ChocolateCount >= requiredCylinders;
+        bool cylindersDone = gameManager.ChocolateCount >= requiredChocolate;
 
         shoppingListText.text =
             "SHOPPING LIST:\n\n" +
@@ -54,7 +54,7 @@ public class ShoppingListManager : MonoBehaviour
             "Apples: " + gameManager.AppleCount + "/" + requiredApples +
             (spheresDone ? " [X]" : " [ ]") + "\n\n" +
 
-            "Chocolate bars: " + gameManager.ChocolateCount + "/" + requiredCylinders +
+            "Chocolate bars: " + gameManager.ChocolateCount + "/" + requiredChocolate +
             (cylindersDone ? " [X]" : " [ ]");
 
         //Is shopping list complete?
@@ -65,6 +65,17 @@ public class ShoppingListManager : MonoBehaviour
         else
         {
             completionText.text = "";
+        }
+    }
+
+    public bool IsShoppingListComplete
+    {
+        get
+        {
+            return gameManager.CerealCount >= requiredCereal &&
+                   gameManager.MilkCount >= requiredMilk &&
+                   gameManager.AppleCount >= requiredApples &&
+                   gameManager.ChocolateCount >= requiredChocolate;
         }
     }
 }

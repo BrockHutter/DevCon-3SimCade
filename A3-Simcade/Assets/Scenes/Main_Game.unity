@@ -46809,6 +46809,7 @@ GameObject:
   m_Component:
   - component: {fileID: 526201867}
   - component: {fileID: 526201866}
+  - component: {fileID: 526201868}
   m_Layer: 0
   m_Name: Cashier
   m_TagString: Untagged
@@ -46852,6 +46853,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &526201868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 526201865}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb8dc40fa582594c81eb686f1ca6a2b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shoppingListManager: {fileID: 1435268682}
 --- !u!1001 &526297154
 PrefabInstance:
   m_ObjectHideFlags: 0
