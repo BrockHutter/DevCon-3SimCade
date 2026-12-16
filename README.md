@@ -88,3 +88,13 @@ Dec 16 - Updated GDD in GitHub
 **Engine:** Unity
 
 **Unity Version:** 2022.3.62f2
+
+**Asset Sources:**
+
+Pet shop assets: https://reodesuxz.itch.io/low-poly-pet-shop-pack 
+
+Cute Supermarket assets: https://assetstore.unity.com/packages/3d/props/food/cute-supermarket-lite-302941 
+
+Lite Grocery Store Pack: https://assetstore.unity.com/packages/3d/environments/lite-grocery-store-pack-378776 
+
+Shopping Cart made by Aidan Thomas
