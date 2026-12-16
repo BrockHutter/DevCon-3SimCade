@@ -89,7 +89,7 @@ Dec 16 - Updated GDD in GitHub
 
 **Unity Version:** 2022.3.62f2
 
-#Assets
+## Assets
 **Asset Sources:**
 
 Pet shop assets: https://reodesuxz.itch.io/low-poly-pet-shop-pack 
