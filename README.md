@@ -1,4 +1,4 @@
-# Name Of Game: Cartastrophe
+# Name Of Game: Shopping Scurry
 **Group Members:** Arijah Urrahman, Brock Hutter, Aidan Thomas
 
 **Project:** Simcade prototype, Digital Prototyping Development, Mohawk College
