@@ -1,4 +1,7 @@
 # Name Of Game: Shopping Scurry
+
+**Designer Commentary Video:** https://www.youtube.com/watch?v=AO0uMvgAPFw
+
 **Group Members:** Arijah Urrahman, Brock Hutter, Aidan Thomas
 
 **Project:** Simcade prototype, Digital Prototyping Development, Mohawk College
