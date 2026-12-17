@@ -40,7 +40,7 @@ The game takes place inside a 3D grocery store with multiple aisles, shelves, pr
 
 Dec 1 - Initial commit
 
-Dec 9 - Merge Branch
+Dec 9 - Imported Assets & Created map/level layout
 
 **Aidans Commits:**
 
